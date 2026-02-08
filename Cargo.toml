@@ -1,0 +1,9 @@
+[package]
+name = "lcf-visitor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+indicatif = { version = "0.18.3", features = ["rayon"] }
+lcf = "0.8.2"
+rayon = "1.11.0"
